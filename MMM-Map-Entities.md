@@ -1,5 +1,5 @@
 # Map Entitites
-This is a list of entities that you can use with [MMM](https://steamcommunity.com/sharedfiles/filedetails/?id=2966527753). For comfortable editing experience I advise you to play in `Sandbox` game mode (not to be confused with GMod's Sandbox gamemode) with sandbox mode (`dmu_server_sandbox`) enabled. For some reason, Hammer keyvalues don't work with MMM. Because of that you need to use different keyvalues.
+This is a list of entities that you can use with [MMM](https://steamcommunity.com/sharedfiles/filedetails/?id=2966527753). For comfortable editing experience I advise you to play in `Sandbox` game mode (not to be confused with GMod's Sandbox gamemode) with sandbox mode (`dmu_server_sandbox`) enabled. For some reason, Hammer keyvalues don't work with MMM. Because of that you need to use different keyvalues (right click -> edit keyvalues).
 
 ## dmu_weapon_spawner
 ![](https://i.imgur.com/ncahk0a.jpg)
