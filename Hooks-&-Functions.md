@@ -17,6 +17,13 @@
 * `plymeta:SetScore(number score)` - sets the score of this player
 * `plymeta:GetScore()` - gets the score of this player
 * `plymeta:AddScore(number score)` - adds this number to the score of this player
+## Bot objectives
+* `DMU.AddBotObjective(entity)` - marks the entity as a bot objective. All bots regardless of their team will walk to this entity
+* `DMU.RemoveBotObjective(entity)`
+* `DMU.AddBotTeamObjective(team_i, entity)` - marks the entity as a team bot objective. This has a priority over regular bot objectives
+* `DMU.RemoveBotTeamObjective(team_i, entity)`
+* `DMU.AddBotPersonalObjective(ply, entity)` - marks the entity as an objective for a specific bot. This has a priority over regular and team bot objectives
+* `DMU.RemoveBotPersonalObjective(ply, entity)`
 ## 3D2D
 Functions below are meant for simple 3D2D stuff. Do not use them if you need to update stuff a lot! Code your own solution instead.
 * `DMU.Add3D2DEnt(entity ent, string mat, color color)` - adds a 3D2D sprite to an entity. Repeated calls will replace current 3D2D sprite
@@ -50,3 +57,4 @@ Functions below are meant for simple 3D2D stuff. Do not use them if you need to 
     * hill - hill entity
     * team - index of the team that control this hill
 * `DMU_TagCollected(entity tag, player ply)` - called after a tag has been collected
+* `DMU_TimeLimitReached()` - called after match/round time limit has been reached. Returning true in this hook will cause it to not execute default behavior (ending round without winners/ending match with some winner)
