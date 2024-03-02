@@ -21,4 +21,5 @@
 * Survival
 * SWAT
 * Takedown
+* Team Fiesta
 * Zombie VIP
