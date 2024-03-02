@@ -58,3 +58,7 @@ Functions below are meant for simple 3D2D stuff. Do not use them if you need to 
     * team - index of the team that control this hill
 * `DMU_TagCollected(entity tag, player ply)` - called after a tag has been collected
 * `DMU_TimeLimitReached()` - called after match/round time limit has been reached. Returning true in this hook will cause it to not execute default behavior (ending round without winners/ending match with some winner)
+* `DMU_HoldZoneCaptured(capturing_team, new_team, old_team)` - called after a hill has been captured, including both when it was partially and fully captured
+    * capturing_team - team which has captured the hill
+    * new_team - team which now controls the hill (-1 for none)
+    * old_team - team which used to control the hill (-1 for none)
