@@ -27,3 +27,6 @@ NOTE: THIS IS A BRUSH ENTITY. YOU CAN'T SPAWN THIS WITH MMM, USE DMU_HOLD_ZONE I
 This is trigger_dmu_hold_zone but for MMM. **Hills get deleted automatically** when playing in a game mode that doesn't use them. Also note that **a hill can't be moved around when `dmu_server_sandbox` is 0**. This is done to avoid shenanigans with collisions.
 ### Key Values
 * Identifier - You get the idea
+
+# Removing replaced weapon/item spawns
+If you don't like weapon spawns on a specific map, you can use MMM's entity blacklist to remove all entities with a provided classname (NOTE: this is DMU specific functionality). See [this page](https://github.com/kirillbrest123/deathmatch-unlimited/wiki/Weapons#hl2-weapons-rarities) for a list of all hl2 weapons that get replaced. On TTT maps `ttt_random_weapon` entities get replaced.
