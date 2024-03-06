@@ -1,2 +1,0 @@
-# Bot objectives
-Bots will go towards the closest entity from `DMU.BotObjectives` and `DMU.BotTeamObjectives[team]` tables, stopping along the way to grab weapons and pickups. Don't forget that you need to remove your entities from these tables when removing them.
