@@ -47,8 +47,8 @@ Functions below are meant for simple 3D2D stuff. Do not use them if you need to 
 * `DMU.AutoAssign(player ply)` - automatically assigns a player to a team with least players
 # Hooks
 ## Shared
-* `DMU_GameEnded(winner)` - on server, winner can be a player or a team index. On client, will be either an entity index or a team index (use `DMU.Mode.FFA` to figure it out)
-* `DMU_RoundEnded(winner)` - on server, winner can be a player or a team index. On client, will be either an entity index or a team index (use `DMU.Mode.FFA` to figure it out)
+* `DMU_GameEnded(winner)` - winner can be a player or a team index
+* `DMU_RoundEnded(winner)` - winner can be a player or a team index
 * `DMU_PreRoundStart()` - called after the map has been cleaned-up but before players have been respawned and countdown has started
 * `DMU_PlayerReceivedMedal(player ply, string medal)` - called after a player has receiver a medal
 ## Server
