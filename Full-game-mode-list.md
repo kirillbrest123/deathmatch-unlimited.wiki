@@ -23,3 +23,7 @@
 * Takedown
 * Team Fiesta
 * Zombie VIP
+* Oddball
+* Flying Oddball
+* Total Control
+* Tag Hunt
